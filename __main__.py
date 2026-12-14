@@ -1,7 +1,7 @@
+print(f"Start")
+
 import time
 import pyautogui
-
-print(f"Start")
 
 # Searched in priority order (first match gets clicked)
 TARGET_IMAGES = [

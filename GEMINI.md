@@ -1,0 +1,3 @@
+This project needs to work with cachyos. It needs to look on screen for reytry.png and click on it when its sees it. Keep in mind Cachyos uses KDE and wayland...
+
+To activate python run: . venv/bin/activate

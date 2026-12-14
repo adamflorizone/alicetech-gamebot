@@ -1,1 +1,1 @@
-sudo pacman -S tk scrot gnome-screenshot
+sudo pacman -S tk gnome-screenshot

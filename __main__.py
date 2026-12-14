@@ -11,6 +11,8 @@ TARGET_IMAGES = [
 ]
 CONFIDENCE = 0.8
 
+exit()
+
 def find_and_click_any():
     # Take one screenshot to reuse for all images
     screenshot = pyautogui.screenshot()

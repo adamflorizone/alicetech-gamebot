@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 
 # git pull
-python -m venv .venv
-. venv/bin/activate && python3 .
+python3 -m venv .venv
+source .venv/bin/activate
+python3 .

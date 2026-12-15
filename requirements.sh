@@ -3,6 +3,13 @@ set -Eeuo pipefail
 
 # sudo pacman -S openbox xorg-server tk gnome-screenshot scrot
 # DISPLAY=:0 XAUTHORITY="$(echo /run/user/1000/xauth_*)" scrot ~/screenshot.png
+# grep -E 'HandleLidSwitch' /etc/systemd/logind.conf
+echo '
+[Login]
+HandleLidSwitch=ignore
+HandleLidSwitchExternalPower=ignore
+HandleLidSwitchDocked=ignore
+'
 
 mkdir -p ~/.config/openbox
 cat <<'EOF' > ~/.config/openbox/autostart

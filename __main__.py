@@ -6,16 +6,17 @@ import os
 import platform
 import subprocess
 
-STEAM_APP_ID = "2062430"
-steam_uri = f"steam://rungameid/{STEAM_APP_ID}"
+if False:
+    STEAM_APP_ID = "2062430"
+    steam_uri = f"steam://rungameid/{STEAM_APP_ID}"
 
-system = platform.system()
-if system == "Windows":
-    os.startfile(steam_uri)
-elif system == "Darwin":  # macOS
-    subprocess.run(["open", steam_uri], check=True)
-else:  # Linux
-    subprocess.run(["xdg-open", steam_uri], check=True)
+    system = platform.system()
+    if system == "Windows":
+        os.startfile(steam_uri)
+    elif system == "Darwin":  # macOS
+        subprocess.run(["open", steam_uri], check=True)
+    else:  # Linux
+        subprocess.run(["xdg-open", steam_uri], check=True)
 
 # Searched in priority order (first match gets clicked)
 TARGET_IMAGES = [

@@ -19,9 +19,9 @@ else:  # Linux
 
 # Searched in priority order (first match gets clicked)
 TARGET_IMAGES = [
+    "images/return.png",
     "images/retry.png",
     "images/cool.png",
-    # "close_popup.png",
 ]
 CONFIDENCE = 0.8
 

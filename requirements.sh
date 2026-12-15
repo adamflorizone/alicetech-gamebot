@@ -8,13 +8,13 @@ cat <<'EOF' > ~/.config/openbox/autostart
 #!/usr/bin/env bash
 
 systemctl --user start app-dev.lizardbyte.app.Sunshine.service &
-systemctl --user start alicetech.gamebot.service &
+systemctl --user start "$1.service" &
 
 steam &
 EOF
 
 mkdir -p ~/.config/systemd/user
-cat <<'EOF' > ~/.config/systemd/user/alicetech.gamebot.service
+cat <<'EOF' > ~/.config/systemd/user/"$1.service"
 [Unit]
 Description=AliceTech GameBot Service
 After=network-online.target
@@ -33,7 +33,7 @@ WantedBy=default.target
 EOF
 
 systemctl --user daemon-reload
-systemctl --user enable alicetech.gamebot.service
-systemctl --user start alicetech.gamebot.service
-systemctl --user status alicetech.gamebot.service
-journalctl --user -u alicetech.gamebot.service -n 30 --no-pager
+systemctl --user enable "$1.service"
+systemctl --user start "$1.service"
+systemctl --user status "$1.service"
+journalctl --user -u "$1.service" -n 30 --no-pager

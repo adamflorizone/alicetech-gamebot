@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
 
-sudo pacman -S openbox xorg-server tk gnome-screenshot
-
+# sudo pacman -S openbox xorg-server tk gnome-screenshot
 
 mkdir -p ~/.config/openbox
 cat <<'EOF' > ~/.config/openbox/autostart

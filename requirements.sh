@@ -24,7 +24,7 @@ Wants=network-online.target
 Type=simple
 # Replace with the actual path to your bot binary, script, or virtual environment
 WorkingDirectory=%h/Documents/repos/remote/alicetech-gamebot
-ExecStart=/bin/sh -c 'source ./.venv/bin/activate && python3 .'
+ExecStart=/bin/sh -c 'source ./.venv/bin/activate && PYTHONUNBUFFERED=1 python3 .'
 Restart=on-failure
 RestartSec=5
 

@@ -1,0 +1,16 @@
+{
+  "name": "alicetech-gamebot",
+  "files": [
+    { "git": 1 }
+  ],
+  "build": {
+    "directory": ".",
+    "default_target": "default",
+    "targets": [
+      {
+        "name": "default",
+        "run_cmd": "FORCE=true ../autopush.sh owner@steamusb.internal.headscale.alicetech.net"
+      }
+    ]
+  }
+}

@@ -21,6 +21,7 @@ if False:
 # Searched in priority order (first match gets clicked)
 TARGET_IMAGES = [
     #"images/return.png",
+    "images/whoa.png",
     "images/retry.png",
     "images/cool.png",
 ]

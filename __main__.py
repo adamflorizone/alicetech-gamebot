@@ -20,10 +20,10 @@ if False:
 
 # Searched in priority order (first match gets clicked)
 TARGET_IMAGES = [
-    #"images/return.png",
-    "images/whoa.png",
-    "images/retry.png",
-    "images/cool.png",
+    #"images/games/BALLxPIT/images/return.png",
+    "images/games/BALLxPIT/images/whoa.png",
+    "images/games/BALLxPIT/images/retry.png",
+    "images/games/BALLxPIT/images/cool.png",
 ]
 CONFIDENCE = 0.8
 
